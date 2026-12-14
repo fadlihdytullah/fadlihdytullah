@@ -9,7 +9,3 @@ Fullstack developer in Jakarta, from a frontend background (React, Next.js), now
 **Stack**
 
 `TypeScript` `React` `Next.js` `Tailwind CSS` `Laravel` `Inertia` `BigQuery` `dbt` `AWS` `Google Cloud`
-
-**Elsewhere**
-
-[fadlihidayatullah.pro](https://fadlihidayatullah.pro) · [X @suikofadli](https://x.com/suikofadli)
